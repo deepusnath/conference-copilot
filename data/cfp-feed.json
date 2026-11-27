@@ -1,95 +1,9 @@
 {
  "type": "copilot-scout-digest",
  "version": 1,
- "date": "2026-11-24",
+ "date": "2026-11-27",
  "source": "scrapers",
  "venues": [
-  {
-   "id": "wcfp-ieee-bdee-2027-202767",
-   "acr": "IEEE BDEE 2027",
-   "name": "IEEE--2027 The 7th International Conference on Big Data Engineering and Education (BDEE 2027)",
-   "city": "Zhengzhou, Henan, China",
-   "event": "2027-04-16",
-   "dl": "2026-11-25",
-   "approx": true,
-   "tier": 2,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202767",
-   "why": "WikiCFP find (category: education) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
-   "fits": [
-    2
-   ],
-   "sub": "verify",
-   "src": "wikicfp scraper"
-  },
-  {
-   "id": "wcfp-springer-aeit-2027-194951",
-   "acr": "Springer AEIT 2027",
-   "name": "Springer--2027 8th International Conference on Advances in Education and Information Technology (AEIT 2027)",
-   "city": "Osaka, Japan",
-   "event": "2027-01-22",
-   "dl": "2026-11-25",
-   "approx": true,
-   "tier": 2,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194951",
-   "why": "WikiCFP find (category: education) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
-   "fits": [
-    2,
-    4
-   ],
-   "sub": "verify",
-   "src": "wikicfp scraper"
-  },
-  {
-   "id": "wcfp-icise-ie-2026-203887",
-   "acr": "ICISE-IE 2026",
-   "name": "IEEE 2026 7th International Conference on Information Science and Education",
-   "city": "Guangzhou, China",
-   "event": "2026-12-18",
-   "dl": "2026-11-27",
-   "approx": true,
-   "tier": 2,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203887",
-   "why": "WikiCFP find (category: education) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
-   "fits": [
-    2
-   ],
-   "sub": "verify",
-   "src": "wikicfp scraper"
-  },
-  {
-   "id": "wcfp-end-2027-203480",
-   "acr": "END 2027",
-   "name": "International Conference on Education and New Developments 2027",
-   "city": "Valencia, Spain",
-   "event": "2027-06-19",
-   "dl": "2026-11-27",
-   "approx": true,
-   "tier": 2,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203480",
-   "why": "WikiCFP find (category: education) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
-   "fits": [
-    2
-   ],
-   "sub": "verify",
-   "src": "wikicfp scraper"
-  },
-  {
-   "id": "wcfp-inpact-2027-203160",
-   "acr": "InPACT 2027",
-   "name": "International Psychological Applications Conference and Trends 2027",
-   "city": "Valencia, Spain",
-   "event": "2027-04-17",
-   "dl": "2026-11-27",
-   "approx": true,
-   "tier": 2,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203160",
-   "why": "WikiCFP find (category: psychology) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
-   "fits": [
-    2
-   ],
-   "sub": "verify",
-   "src": "wikicfp scraper"
-  },
   {
    "id": "wcfp-ije-2026-200354",
    "acr": "IJE 2026",
@@ -108,24 +22,6 @@
    "src": "wikicfp scraper"
   },
   {
-   "id": "wcfp-ijite-2026-195298",
-   "acr": "IJITE 2026",
-   "name": "International Journal on Integrating Technology in Education",
-   "city": "N/A",
-   "event": null,
-   "dl": "2026-11-28",
-   "approx": true,
-   "tier": 2,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195298",
-   "why": "WikiCFP find (category: education) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
-   "fits": [
-    2,
-    4
-   ],
-   "sub": "verify",
-   "src": "wikicfp scraper"
-  },
-  {
    "id": "wcfp-mltec-2026-192175",
    "acr": "MLTEC  2026",
    "name": "7th International Conference on Machine Learning Techniques",
@@ -135,6 +31,24 @@
    "approx": true,
    "tier": 2,
    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192175",
+   "why": "WikiCFP find (category: education) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
+   "fits": [
+    2,
+    4
+   ],
+   "sub": "verify",
+   "src": "wikicfp scraper"
+  },
+  {
+   "id": "wcfp-ijite-2026-195298",
+   "acr": "IJITE 2026",
+   "name": "International Journal on Integrating Technology in Education",
+   "city": "N/A",
+   "event": null,
+   "dl": "2026-11-28",
+   "approx": true,
+   "tier": 2,
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195298",
    "why": "WikiCFP find (category: education) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
    "fits": [
     2,
@@ -295,7 +209,25 @@
    "approx": true,
    "tier": 2,
    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194956",
-   "why": "WikiCFP find (category: e-learning) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
+   "why": "WikiCFP find (category: education) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
+   "fits": [
+    2,
+    4
+   ],
+   "sub": "verify",
+   "src": "wikicfp scraper"
+  },
+  {
+   "id": "wcfp-ieee-eeit-2027-202759",
+   "acr": "IEEE EEIT 2027",
+   "name": "IEEE--2027 The 5th International Conference on Engineering Education and Information Technology (EEIT 2027)",
+   "city": "Tokyo, Japan",
+   "event": "2027-03-27",
+   "dl": "2026-12-05",
+   "approx": true,
+   "tier": 2,
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202759",
+   "why": "WikiCFP find (category: education) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
    "fits": [
     2,
     4
@@ -322,19 +254,18 @@
    "src": "wikicfp scraper"
   },
   {
-   "id": "wcfp-ieee-eeit-2027-202759",
-   "acr": "IEEE EEIT 2027",
-   "name": "IEEE--2027 The 5th International Conference on Engineering Education and Information Technology (EEIT 2027)",
-   "city": "Tokyo, Japan",
-   "event": "2027-03-27",
-   "dl": "2026-12-05",
+   "id": "wcfp-springer-ielr-2027-200172",
+   "acr": "Springer IELR 2027",
+   "name": "Springer--2027 4th International Conference on Innovative Education and Learning Resources (IELR 2027)",
+   "city": "Osaka, Japan",
+   "event": "2027-04-09",
+   "dl": "2026-12-10",
    "approx": true,
    "tier": 2,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202759",
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200172",
    "why": "WikiCFP find (category: e-learning) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
    "fits": [
-    2,
-    4
+    2
    ],
    "sub": "verify",
    "src": "wikicfp scraper"
@@ -353,23 +284,6 @@
    "fits": [
     2,
     4
-   ],
-   "sub": "verify",
-   "src": "wikicfp scraper"
-  },
-  {
-   "id": "wcfp-springer-ielr-2027-200172",
-   "acr": "Springer IELR 2027",
-   "name": "Springer--2027 4th International Conference on Innovative Education and Learning Resources (IELR 2027)",
-   "city": "Osaka, Japan",
-   "event": "2027-04-09",
-   "dl": "2026-12-10",
-   "approx": true,
-   "tier": 2,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200172",
-   "why": "WikiCFP find (category: e-learning) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
-   "fits": [
-    2
    ],
    "sub": "verify",
    "src": "wikicfp scraper"
@@ -420,6 +334,24 @@
    "approx": true,
    "tier": 2,
    "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201365",
+   "why": "WikiCFP find (category: e-learning) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
+   "fits": [
+    2,
+    4
+   ],
+   "sub": "verify",
+   "src": "wikicfp scraper"
+  },
+  {
+   "id": "wcfp-springer-aeit-2027-194951",
+   "acr": "Springer AEIT 2027",
+   "name": "Springer--2027 8th International Conference on Advances in Education and Information Technology (AEIT 2027)",
+   "city": "Osaka, Japan",
+   "event": "2027-01-22",
+   "dl": "2026-12-15",
+   "approx": true,
+   "tier": 2,
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194951",
    "why": "WikiCFP find (category: e-learning) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
    "fits": [
     2,
@@ -501,6 +433,23 @@
    "src": "wikicfp scraper"
   },
   {
+   "id": "wcfp-ieee-bdee-2027-202767",
+   "acr": "IEEE BDEE 2027",
+   "name": "IEEE--2027 The 7th International Conference on Big Data Engineering and Education (BDEE 2027)",
+   "city": "Zhengzhou, Henan, China",
+   "event": "2027-04-16",
+   "dl": "2026-12-25",
+   "approx": true,
+   "tier": 2,
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202767",
+   "why": "WikiCFP find (category: e-learning) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
+   "fits": [
+    2
+   ],
+   "sub": "verify",
+   "src": "wikicfp scraper"
+  },
+  {
    "id": "wcfp-selac-2027-202571",
    "acr": "SELAC 2027",
    "name": "VI International Congress on Student Engagement in Learning and in the Academic Community: Challenges of Education in the Age of Artificial Intelligence",
@@ -520,36 +469,18 @@
    "src": "wikicfp scraper"
   },
   {
-   "id": "wcfp-icmei-2027-202761",
-   "acr": "ICMEI 2027",
-   "name": "2027 The 14th International Conference on Management and Education Innovation (ICMEI 2027)",
-   "city": "London, United Kingdom",
-   "event": "2027-06-09",
-   "dl": "2027-01-20",
+   "id": "wcfp-icdel-2027-204554",
+   "acr": "ICDEL 2027",
+   "name": "2027 the 12th International Conference on Distance Education and Learning (ICDEL 2027)",
+   "city": "Wuhu, China",
+   "event": "2027-06-25",
+   "dl": "2027-01-10",
    "approx": true,
    "tier": 2,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202761",
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204554",
    "why": "WikiCFP find (category: e-learning) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
    "fits": [
     2
-   ],
-   "sub": "verify",
-   "src": "wikicfp scraper"
-  },
-  {
-   "id": "wcfp-icedl-2027-202557",
-   "acr": "ICEDL 2027",
-   "name": "2027 11th International Conference on Education and Distance Learning (ICEDL 2027)",
-   "city": "Florence, Italy",
-   "event": "2027-07-05",
-   "dl": "2027-01-25",
-   "approx": true,
-   "tier": 2,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202557",
-   "why": "WikiCFP find (category: e-learning) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
-   "fits": [
-    2,
-    4
    ],
    "sub": "verify",
    "src": "wikicfp scraper"
