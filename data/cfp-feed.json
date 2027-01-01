@@ -1,63 +1,9 @@
 {
  "type": "copilot-scout-digest",
  "version": 1,
- "date": "2026-12-29",
+ "date": "2027-01-01",
  "source": "scrapers",
  "venues": [
-  {
-   "id": "wcfp-eaet-2027-200154",
-   "acr": "EAET 2027",
-   "name": "IEEE--2027 the 8th European Advanced Educational Technology Conference (EAET 2027)",
-   "city": "Cambridge, UK",
-   "event": "2027-03-19",
-   "dl": "2026-12-30",
-   "approx": true,
-   "tier": 2,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200154",
-   "why": "WikiCFP find (category: e-learning) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
-   "fits": [
-    2,
-    4
-   ],
-   "sub": "verify",
-   "src": "wikicfp scraper"
-  },
-  {
-   "id": "wcfp-edss-2027-204640",
-   "acr": "EDSS 2027",
-   "name": "2027 4th International Conference on Educational Development and Social Sciences",
-   "city": "Beijing, China",
-   "event": "2027-01-15",
-   "dl": "2026-12-31",
-   "approx": true,
-   "tier": 2,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204640",
-   "why": "WikiCFP find (category: education) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
-   "fits": [
-    2
-   ],
-   "sub": "verify",
-   "src": "wikicfp scraper"
-  },
-  {
-   "id": "wcfp-selac-2027-202571",
-   "acr": "SELAC 2027",
-   "name": "VI International Congress on Student Engagement in Learning and in the Academic Community: Challenges of Education in the Age of Artificial Intelligence",
-   "city": "Faro, Portugal",
-   "event": "2027-06-23",
-   "dl": "2026-12-31",
-   "approx": true,
-   "tier": 2,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202571",
-   "why": "WikiCFP find (category: education) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
-   "fits": [
-    1,
-    2,
-    4
-   ],
-   "sub": "verify",
-   "src": "wikicfp scraper"
-  },
   {
    "id": "wcfp-icite-2027-201367",
    "acr": "ICITE  2027",
@@ -389,6 +335,24 @@
    "why": "WikiCFP find (category: e-learning) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
    "fits": [
     2
+   ],
+   "sub": "verify",
+   "src": "wikicfp scraper"
+  },
+  {
+   "id": "wcfp-eaet-2027-200154",
+   "acr": "EAET 2027",
+   "name": "IEEE--2027 the 8th European Advanced Educational Technology Conference (EAET 2027)",
+   "city": "Cambridge, UK",
+   "event": "2027-03-19",
+   "dl": "2027-01-20",
+   "approx": true,
+   "tier": 2,
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200154",
+   "why": "WikiCFP find (category: e-learning) — UNVETTED: run the vet checklist (indexing, organisers, predatory signals) before shortlisting.",
+   "fits": [
+    2,
+    4
    ],
    "sub": "verify",
    "src": "wikicfp scraper"
